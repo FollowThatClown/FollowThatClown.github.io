@@ -1,4 +1,82 @@
-﻿VERSION 8 CHANGELOG
+﻿VERSION 9 CHANGELOG
+====================
+
+INDELIBLE SIN added.
+
+
+On An Adventure (DYW)
+rules_text: After an Adventure resolves, you can place the exiled card here. You may cast the permanent from exile. => [i](After an Adventure resolves, you can place the exiled card here. You may cast the permanent from exile.)[/i]
+
+Brain Leech
+rules_text: Deathtouch
+When this creature enters, choose one —
+• Return target creature card from your graveyard to your hand. 
+• Amass Skeletons 2. [i](Put two +1/+1 counters on an Army you control. It's also a Skeleton. If you don't control an Army, create a 0/0 black Skeleton Army creature token first.)[/i] => When this creature enters, choose one —
+• Return target creature card from your graveyard to your hand. 
+• Amass Skeletons 2. [i](Put two +1/+1 counters on an Army you control. It's also a Skeleton. If you don't control an Army, create a 0/0 black Skeleton Army creature token first.)[/i]
+pt: 2/2 => 3/2
+
+Pael, the Melting Dragon
+rules_text: Trample
+Graft 6 [i](Pael enters with six +1/+1 counters on him. Whenever a creature enters, you may move a +1/+1 counter from Pael onto that creature.)[/i]
+Whenever Pael or another creature you control dies, if it was modified, you gain 1 life and draw a card. [i](Equipment, Auras you control, and counters are modifications.)[/i] => Trample
+Graft 6 [i](Pael enters with six +1/+1 counters on him. Whenever a creature enters, you may move a +1/+1 counter from Pael onto that creature.)[/i]
+Whenever Pael or another creature you control dies, if it was modified, you gain 2 life and draw a card. [i](Equipment, Auras you control, and counters are modifications.)[/i]
+
+Queen's Mansion
+rules_text: {T}: Add {C}.
+{T}, Pay 1 life: Add {U}.
+Exhaust — {4}{U}{U}: This land becomes a 5/5 artifact creature with hexproof and loses all other types and abilities. [i](This effect lasts indefinitely.)[/i] => {T}: Add {C}.
+{T}, Pay 1 life: Add {U}.
+{4}{U}{U}: This land becomes a 5/5 artifact creature with hexproof and loses all other types and abilities. [i](This effect lasts indefinitely.)[/i]
+
+On An Adventure (DEM)
+rules_text:  => ​
+
+Berdly, Light Nerd
+rules_text: Flying
+As long as you control three or more artifacts, Berdly has base power 5.
+Destiny — {6}{U}{U}, {T}: Draw three cards. Activate only as a sorcery. [i](This costs {6}{U}{U} less if you've resolved a Destiny ability this game.)[/i] => Flying
+Berdly gets +2/+0 as long as you control three or more artifacts.
+Destiny — {6}{U}{U}, {T}: Draw three cards. Activate only as a sorcery. [i](This costs {6}{U}{U} less if you've resolved a Destiny ability this game.)[/i]
+pt: 0/5 => 2/4
+
+Clue (FMA2003)
+
+Cold Comfort
+rules_text: Look at target player's hand. Choose one—
+• Choose a nonland card in that player's hand. That player discards it.
+• That player loses 2 life and you gain 2 life. Up to one target creature connives. [i](Draw a card, then discard a card. If you discarded a nonland, put a +1/+1 counter on that creature.)[/i] => Look at target player's hand. Choose one—
+• Choose a nonland card in that player's hand. That player discards it.
+• That player loses 2 life and you gain 2 life. A creature connives. [i](Draw a card, then discard a card. If you discarded a nonland, put a +1/+1 counter on that creature.)[/i]
+
+Envy, Cruel Impostor
+rules_text: Flash
+You may have Envy enter as a copy of any nonland permanent card put into a graveyard from anywhere this turn, except his name is Envy, Cruel Impostor and he's a legendary 3/3 Homunculus Shapeshifter creature. [i](Not any other types.)[/i] => Flash
+You may have Envy enter as a copy of any nonland permanent card put into a graveyard from anywhere this turn, except his name is Envy, Cruel Impostor and he's a legendary 3/3 Homunculus Shapeshifter creature [i](instead of any other card types)[/i].
+
+Fifth Laboratory
+
+Gluttony, Ravenous Beast
+rules_text: {B}: Exile target card from a graveyard. If it's a creature , you lose 1 life and put a +1/+1 counter on Gluttony.
+Gluttony has first strike as long as a card exiled with him has first strike. The same is true for flying, deathtouch, double strike, haste, hexproof, indestructible, lifelink, menace, reach, skulk, trample, and vigilance. => {B}: Exile target card from a graveyard. If it's a creature, you lose 1 life and put a +1/+1 counter on Gluttony.
+Gluttony has first strike as long as a card exiled with him has first strike. The same is true for flying, deathtouch, double strike, haste, hexproof, indestructible, lifelink, menace, reach, skulk, trample, vigilance, charm, daunt, nimble, and boybanding.
+
+Sloth, Sinister Secretary
+cost: {1}{B} => {1}{UB}
+
+Soldier (FMA2003)
+artist: Urikurage => BONES / Nano Banana
+
+Wrath, Innocent Sin
+rules_text: Lifelink
+You may cast Wrath from your graveyard if he entered it from somewhere other than the battlefield this turn.
+Cycling {1}{WB} => Lifelink
+{2}{WB}: Return Wrath from your graveyard to your hand.
+flavor_text: [i]Just a lost kid who doesn't even know he's not human. Yet. [/i] => [i]Just a poor, lost kid who doesn't even know he's not human. Yet.[/i]
+
+
+VERSION 8 CHANGELOG
 ====================
 
 Strike 5 added.

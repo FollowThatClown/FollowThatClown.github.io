@@ -1,4 +1,128 @@
-﻿VERSION 4 CHANGELOG
+﻿VERSION 5 CHANGELOG
+====================
+
+
+
+Happy Haunt
+rules_text: This land enters tapped.
+When this land enters, surveil 1.
+This land has every basic land type. [i]({T}: Add {W}, {U}, {B}, {R}, or {G}.)[/i] => 
+
+[b]This land enters tapped.
+When this land enters, you choose two colors and gain 2 life.
+{T}: Add one mana of a chosen color.[/b]
+
+Creepover
+rules_text: 
+
+[b]This land enters tapped.
+When this land enters, you choose two colors and gain 2 life.
+{T}: Add one mana of a chosen color.[/b] => This land enters tapped.
+When this land enters, surveil 1.
+This land has every basic land type. [i]({T}: Add {W}, {U}, {B}, {R}, or {G}.)[/i]
+
+Treasure (MH)
+rules_text: {T}, Sacrifice this token: Add one mana of any color. => 
+flavor_text: [i]Be yourself. Be a Monster.[/i] => [i][/i]
+artist: Questneo => Goldfish Inhaler
+
+Aristocrat Hemophile
+rules_text: Flash
+When this creature enters, target creature gets +1/+2 and gains wither until end of turn. [i](This deals damage to creatures in the form of -1/-1 counters.)[/i] => Flash
+When this creature enters, target creature gets +1/+2 and gains wither until end of turn. [i](It deals damage to creatures in the form of -1/-1 counters.)[/i]
+
+Black Rose Antechamber
+
+Crimson Awakener
+pt: 3/7 => 3/6
+
+Cult Curator
+rules_text: This creature enters with a -1/-1 counter on it.
+{1}, Remove a counter from this creature: Create a Blood token. Activate only as a sorcery. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => Menace
+This creature enters with four -1/-1 counters on it.
+When this creature attacks, you may pay {1} and remove a counter from it. If you do, create a Blood token.
+pt: 3/4 => 6/6
+
+Domesticated Bloodletter
+flavor_text: [i]“Just one little scratch from those claws can open up a vein. . . but I don't mind.”
+— Clara, Eager Disciple[/i] => [i]“Just one little scratch from those claws can open up a vein . . . but I don't mind.”
+— Clara, Eager Disciple[/i]
+
+Eager Disciple
+rules_text: Remove a counter from Eager Disciple: It deals 1 damage to target player and you gain 1 life. Activate only once each turn. => Remove a counter from this creature: It deals 1 damage to target player. You gain 1 life. Activate only once each turn.
+
+Lord Vladimir, Crimson Reaper
+
+Parasitic Pigeons
+cost: {B} => {2}{B}
+rules_text: Flying
+When this creature attacks, you may blight 1. If you do, until end of turn, this creature gets +1/+1 and gains lifelink. [i](To blight 1, put a -1/-1 counter on a creature you control.)[/i] => Flying
+When this creature attacks, you may blight 1. If you do, this creature gets +2/+0 until end of turn. [i](To blight 1, put a -1/-1 counter on a creature you control.)[/i]
+pt: 1/1 => 1/4
+
+The Crimson Banquet Hall
+
+Katamari
+
+Pigeon Town
+rules_text: This land enters tapped unless you control a basic land.
+{T}: Add {G}.
+{3}{G}, {T}: Roll 1. This ability costs {2} less to activate if you control your Katamari. [i](Put a +1/+1 counter on your Katamari. If you don't control one, create a 0/0 Katamari creature token with trample first.)[/i] => This land enters tapped unless you control a basic land.
+{T}: Add {G}.
+{3}{G}, {T}: Roll 1. This ability costs {2} less to activate if you control your Katamari. [i](Put a +1/+1 counter on your Katamari. If you don't control one, create a colorless 0/0 Katamari creature token with trample first.)[/i]
+
+Roll Up Colossi!
+rules_text: When this enchantment enters, destroy up to one target artifact, enchantment, or creature with flying, then roll 2. [i](Put two +1/+1 counters on your Katamari. If you don't control one, create a 0/0 Katamari creature token with trample first.)[/i]
+Your Katamari has reach. => When this enchantment enters, destroy up to one target artifact, enchantment, or creature with flying, then roll 2. [i](Put two +1/+1 counters on your Katamari. If you don't control one, create a colorless 0/0 Katamari creature token with trample first.)[/i]
+Your Katamari has reach.
+
+Roll Up History!
+cost: {1}{G} => {2}{G}
+rules_text: Surveil 2, then roll 2. [i](Put two +1/+1 counters on your Katamari. If you don't control one, create a 0/0 Katamari creature token with trample first.)[/i]
+Flashback {4}{G} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i] => Surveil 2, then roll 2. [i](Put two +1/+1 counters on your Katamari. If you don't control one, create a colorless 0/0 Katamari creature token with trample first.)[/i]
+Flashback {3}{G} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i]
+
+Roll Up the Showdown!
+type: Instant => Sorcery
+rules_text: Create X 1/1 green Warrior creature tokens with “When this creature dies, roll 1. [i](Put a +1/+1 counter on your Katamari. If you don't control one, create a 0/0 Katamari creature token with trample first.)[/i]” => Create X 1/1 green Warrior creature tokens with “When this creature dies, roll 1. [i](Put a +1/+1 counter on your Katamari. If you don't control one, create a colorless 0/0 Katamari creature token with trample first.)[/i]”
+
+Roll Up the World!
+rules_text: Flash
+When this enchantment enters, sacrifice your Katamari and any number of other creatures. Roll X, where X is their total power. 
+Your Katamari has ward {3}.
+[i]Channel[/i] — {G}, Discard this card: Target creature gains hexproof until end of turn. => Flash
+When this enchantment enters, sacrifice your Katamari and any number of other creatures. Roll X, where X is their total power. 
+Your Katamari has ward {3}.
+[i][i]Channel[/i] — [/i]{G}, Discard this card: Target creature gains hexproof until end of turn.
+
+Royal Rainbow!
+rules_text: Choose one— 
+• [i]Start the Rolling — [/i]Roll 2.
+• [i]Send Things to Earth —[/i] Target creature gets +3/+3 until end of turn.
+• [i]Earthlings Are Helpful — [/i]Target creature you control deals damage equal to its power to another target creature. => Choose one— 
+• [i]Start the Rolling [/i]— Roll 2.
+• [i]Send Things to Earth[/i] — Target creature gets +3/+3 until end of turn.
+• [i]Earthlings Are Helpful[/i] — Target creature you control deals damage equal to its power to another target creature.
+
+The King Of All Cosmos
+rules_text: Reach, trample
+Whenever The King Of All Cosmos enters or attacks, choose one— 
+• [i]Send the Prince[/i] — Roll 3.
+• [i]Make A Star — [/i]Sacrifice your Katamari. Draw cards equal to its power, then discard three cards.
+Forestcycling {2} => Reach, trample
+Whenever The King enters or attacks, choose one— 
+• [i]Send the Prince[/i] — Roll 3.
+• [i]Make A Star — [/i]Sacrifice your Katamari. If you do, draw cards equal to its power, then discard two cards.
+
+The Queen Of All Cosmos
+rules_text: Reach, vigilance
+Your Katamari has reach and vigilance.
+Whenever you attack with two or more creatures, roll 1. [i](Put a +1/+1 counter on your Katamari. If you don't control one, create a 0/0 Katamari creature token with trample first.)[/i] => Reach, vigilance
+Your Katamari has reach and vigilance.
+Whenever you attack with two or more creatures, roll 1. [i](Put a +1/+1 counter on your Katamari. If you don't control one, create a colorless 0/0 Katamari creature token with trample first.)[/i]
+
+
+VERSION 4 CHANGELOG
 ====================
 
 Clue added.
