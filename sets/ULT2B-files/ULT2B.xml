@@ -5,7 +5,7 @@
 			<name>ULT2B</name>
 			<longname>ULT2B</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-11-29</releasedate>
+			<releasedate>2026-11-30</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -2769,7 +2769,7 @@ Evoke {3}{B}{B} (You may cast this spell for {3}{B}{B}. If you do, he&apos;s sac
 			<name>The Pure Vessel</name>
 			<text>Reach, vigilance, trample
 When The Pure Vessel dies, return up to one target non-Avatar permanent card from your graveyard to your hand.
-Evoke {2}{G} (You may cast this spell for {2}{G}. If you do, he&apos;s sacrificed when he enters.)</text>
+Evoke {2}{G} (You may cast this spell for {2}{G}. If you do, it&apos;s sacrificed when it enters.)</text>
 			<set rarity="rare" picurl="https://followthatclown.github.io/sets/ULT2B-files/img/156.png" num="140">ULT2B</set>
 			<prop>
 				<layout>normal</layout>

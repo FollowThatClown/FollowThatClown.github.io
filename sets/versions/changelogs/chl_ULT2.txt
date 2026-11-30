@@ -1,4 +1,77 @@
-﻿VERSION 5 CHANGELOG
+﻿VERSION 6 CHANGELOG
+====================
+
+
+Meowledy and Purrsephone removed.
+Jiji of the Thirteen Wishes removed.
+
+Clawdeen Wolf
+type: Legendary Creature — Werewolf => Legendary Creature — Werewolf Citizen
+
+Ghoulia Yelps
+type: Legendary Creature — Zombie => Legendary Creature — Zombie Citizen
+rules_text: {T}: Add {C}. Spend it only to fearlead.
+Fearlead — {2}: You gain X life and surveil X, where X is the number of colors among permanents you control. [i](Activate only if Ghoulia entered or attacked this turn and only once.)[/i] => {T}: Add {C}. Spend it only to fearlead.
+Fearlead — {2}: You gain X life and surveil X, where X is the number of colors among permanents you control. Put an exhaustion counter on Ghoulia. [i](Activate only if Ghoulia entered or attacked this turn and only once.)[/i]
+
+Happy Haunt
+rules_text: 
+
+[b]This land enters tapped.
+When this land enters, you choose two colors and gain 2 life.
+{T}: Add one mana of a chosen color.[/b] => [b]This land enters tapped.
+When this land enters, you choose a color and gain 2 life.
+{T}: Add {B} or one mana of the chosen color.[/b]
+
+Robecca Steam
+type: Legendary Artifact Creature — Robot => Legendary Artifact Creature — Robot Citizen
+rules_text: When Robecca enters, draw a card, then discard a card.
+[i]Break Down[/i] — {UB}: Return Robecca from your graveyard to the battlefield with a finality counter on her. She's an artifact. [i](She's not a creature. She likely never will be again. Sorry.)[/i] => When Robecca enters, draw a card, then discard a card.
+{UB}: Return Robecca from your graveyard to the battlefield with a finality counter on her. She's an artifact. [i](She's not a creature. She likely never will be again. Sorry.)[/i]
+flavor_text: [i][/i] => [i]A whiz with technology — if only attending class didn't turn her off.[/i]
+pt: 5/3 => 4/3
+
+Cleo De Nile
+type: Legendary Creature — Zombie Noble => Legendary Creature — Zombie Noble Citizen
+cost: {3}{WB} => {2}{WB}
+rules_text: Lifelink
+Fearlead — {2}: Return target creature card with mana value X or less from your graveyard to your hand, where X is the number of colors among permanents you control. [i](Activate only if Cleo entered or attacked this turn and only once.)[/i] => Lifelink
+Fearlead — {2}: Return target creature card with mana value X or less from your graveyard to your hand, where X is the number of colors among permanents you control. Put an exhaustion counter on Cleo. [i](Activate only if Cleo entered or attacked this turn and only once.)[/i]
+pt: 3/4 => 3/3
+
+Frankie Stein
+type: Legendary Creature — Zombie => Legendary Creature — Zombie Citizen
+rules_text: Ward—Pay 3 life.
+Fearlead — {2}, Discard a card: Frankie deals X damage to target creature, where X is the number of colors among permanents you control. [i](Activate only if Frankie entered or attacked this turn and only once.)[/i] => Ward—Pay 3 life.
+Fearlead — {2}, Discard a card: Frankie deals X damage to target creature, where X is the number of colors among permanents you control. Put an exhaustion counter on her. [i](Activate only if Frankie entered or attacked this turn and only once.)[/i]
+
+Lagoona Blue
+type: Legendary Creature — Merfolk => Legendary Creature — Merfolk Citizen
+rules_text: Fearlead — {2}, Pay 1 life: Mill X cards, where X is the number of colors among permanents you control. You may put a card from among them into your hand. [i](Activate only if Lagoona entered or attacked this turn and only once.)[/i] => Fearlead — {2}, Pay 1 life: Mill X cards, where X is the number of colors among permanents you control. You may put a card from among them into your hand. Put an exhaustion counter on her. [i](Activate only if Lagoona entered or attacked this turn and only once.)[/i]
+flavor_text: [i]Swim captain and diving prodigy hailing from The Land Down Under — that's the sea, if you're a landlocked drongo.[/i] => [i]Swim team captain and diving prodigy hailing from The Land Down Under — that's the sea, if you're a landlocked drongo.[/i]
+
+Spectra Vundergeist
+type: Legendary Creature — Spirit => Legendary Creature — Spirit Citizen
+rules_text: Flash
+Flying, lifelink
+When Spectra enters, shuffle up to one target attacking or blocking creature into its owner's library. Its owner draws a card. => Flash
+Flying
+When Spectra enters, shuffle up to one target attacking or blocking creature into its owner's library. Its owner draws a card.
+
+Wardrobe
+cost: {B} => {1}{B}
+rules_text: When you unlock this door, reveal the top five cards of your library. You may put a white, blue, red, or green card from among them into your hand. If you do, you lose 1 life and discard a card. Shuffle. => When you unlock this door, mill five cards. You may put a white, blue, red, or green card from among them into your hand. You lose 1 life.
+
+Draculaura
+type: Legendary Creature — Vampire => Legendary Creature — Vampire Citizen
+cost: {4}{BR} => {3}{BR}
+rules_text: When Draculaura enters, if you control a white permanent, you may create a tapped Treasure token and lose 1 life. Repeat this process for blue, red, and green.
+Fearlead — {W}{W}{U}{U}{B}{B}{R}{R}{G}{G}: Mill six cards. Put each creature card from among them onto the battlefield. [i](Activate only if Draculaura entered or attacked this turn and only once.)[/i] => Fearlead — {2}: You lose X life and create X tapped Treasure tokens. X is the number of colors among permanents you control. [i](Activate only if Draculaura entered or attacked this turn and only once.)[/i]
+Fearlead — {W}{W}{U}{U}{B}{B}{R}{R}{G}{G}: Mill six cards. Put each creature card from among them onto the battlefield.
+pt: 4/4 => 4/5
+
+
+VERSION 5 CHANGELOG
 ====================
 
 

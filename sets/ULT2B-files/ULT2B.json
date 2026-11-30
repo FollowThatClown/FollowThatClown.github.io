@@ -3182,7 +3182,7 @@
             "alias": "",
             "position": "144",
             "rotated": false,
-            "notes": "!tag HK"
+            "notes": "!tag Hollow Knight"
         },
         {
             "card_name": "Empty One, Returned Traveler",
@@ -3266,7 +3266,7 @@
             "alias": "",
             "position": "148",
             "rotated": false,
-            "notes": "!tag HK\n\n!exportname Insect Spirit (HK)\n\n!related Moth Seer"
+            "notes": "!tag Hollow Knight\n\n!exportname Insect Spirit (HK)\n\n!related Moth Seer"
         },
         {
             "card_name": "Knight's Resting Place",
@@ -3392,7 +3392,7 @@
             "alias": "",
             "position": "154",
             "rotated": false,
-            "notes": "!tag HK"
+            "notes": "!tag Hollow Knight"
         },
         {
             "card_name": "The Hollow Knight",
@@ -3423,7 +3423,7 @@
             "number": 140,
             "color_identity": "G",
             "cost": "{5}{G}{G}",
-            "rules_text": "Reach, vigilance, trample\nWhen The Pure Vessel dies, return up to one target non-Avatar permanent card from your graveyard to your hand.\nEvoke {2}{G} [i](You may cast this spell for {2}{G}. If you do, he's sacrificed when he enters.)[/i]",
+            "rules_text": "Reach, vigilance, trample\nWhen The Pure Vessel dies, return up to one target non-Avatar permanent card from your graveyard to your hand.\nEvoke {2}{G} [i](You may cast this spell for {2}{G}. If you do, it's sacrificed when it enters.)[/i]",
             "flavor_text": "[i]\u201cDeepest silence in holy shell, / Given nail and named a Knight, / Bound by chain and egg and spell, / Hear Our plea! Reveal thy Light!\u201d[/i]",
             "pt": "7/5",
             "special_text": "",
@@ -3434,7 +3434,7 @@
             "alias": "",
             "position": "156",
             "rotated": false,
-            "notes": "!tag HK"
+            "notes": "!tag Hollow Knight"
         },
         {
             "card_name": "The White Palace",
@@ -6731,5 +6731,5 @@
             "notes": "!tag FMA2003"
         }
     ],
-    "version": 9
+    "version": 10
 }
