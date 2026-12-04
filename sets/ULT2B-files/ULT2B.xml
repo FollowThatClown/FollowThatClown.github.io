@@ -5,7 +5,7 @@
 			<name>ULT2B</name>
 			<longname>ULT2B</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-03</releasedate>
+			<releasedate>2026-12-04</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -6063,7 +6063,7 @@ This land has all basic land types.
 		<card>
 			<name>G.D.A Control Room</name>
 			<text>{T}: Add {C}.
-{T}, Pay 1 life: Add {W}{U}.
+{T}, Pay 1 life: Add {W} or {U}.
 {W}{U}, {T}: Surveil 2. Activate only if a creature you controlled left this turn.</text>
 			<set rarity="rare" picurl="https://followthatclown.github.io/sets/ULT2B-files/img/343.png" num="246">ULT2B</set>
 			<prop>
@@ -6146,7 +6146,7 @@ When Duplikate enters, if you cast her, create two tokens that are each copies o
 		<card>
 			<name>Cecil, G.D.A Director</name>
 			<text>Whenever Cecil or another creature you control leaves, you may put a +1/+1 counter on target creature. Do this only once each turn.
-{5}: Exile Cecil. Return him to the battlefield under your control at the beginning of the next end step.</text>
+Teleportation Network — {4}{WU}: Exile target creature you control. Return it to the battlefield under your control at the beginning of the next end step.</text>
 			<set rarity="rare" picurl="https://followthatclown.github.io/sets/ULT2B-files/img/348.png" num="173">ULT2B</set>
 			<prop>
 				<layout>normal</layout>
@@ -6204,7 +6204,7 @@ Reconstitute Matter — When Atom Eve enters, return up to one other target perm
 		<card>
 			<name>Robot</name>
 			<text>Vigilance
-Whenever a creature you control leaves, put an analysis counter on Robot. This ability triggers only once each turn.
+Whenever a creature you control leaves, put an analysis counter on Robot.
 {1}, {T}: Draw a card. Discard a card unless you remove a counter from Robot.</text>
 			<set rarity="rare" picurl="https://followthatclown.github.io/sets/ULT2B-files/img/351.png" num="169">ULT2B</set>
 			<prop>
@@ -6240,9 +6240,8 @@ Each player chooses any number of creatures they control with total power 4 or l
 		<card>
 			<name>Invincible, Mark Grayson</name>
 			<text>Flying, indestructible
-At the beginning of your upkeep, choose one.
-• Be the Good Guy — Tap Invincible. If he becomes tapped this way, draw a card.
-• Save The World — Sacrifice a creature.</text>
+At the beginning of your upkeep, tap Invincible.
+Whenever a creature you control leaves, untap Invincible.</text>
 			<set rarity="rare" picurl="https://followthatclown.github.io/sets/ULT2B-files/img/353.png" num="167">ULT2B</set>
 			<prop>
 				<layout>normal</layout>
@@ -6450,7 +6449,7 @@ Forestcycling {2}</text>
 		<card>
 			<name>Tools of the Trade</name>
 			<text>Flash
-When this artifact enters, target creature gains deathtouch until end of turn. If that creature already had deathtouch, put two +1/+1 counters on it instead.
+When this artifact enters, put your choice of a deathtouch counter or a +1/+1 counter on target creature.
 {2}, {T}: Surveil 2. If a creature dealt combat damage to an opponent this turn, draw a card.</text>
 			<set rarity="rare" picurl="https://followthatclown.github.io/sets/ULT2B-files/img/365.png" num="158">ULT2B</set>
 			<prop>
@@ -6502,7 +6501,7 @@ As long as a creature has dealt combat damage to an opponent this turn, this car
 		</card>
 		<card>
 			<name>Wraith Form</name>
-			<text>Bestow {4}{G} (If you cast this card for its bestow cost, it&apos;s an Aura spell with enchant creature. It becomes a creature again if it&apos;s not attached.)
+			<text>Bestow {5}{G} (If you cast this card for its bestow cost, it&apos;s an Aura spell with enchant creature. It becomes a creature again if it&apos;s not attached.)
 Deathtouch
 Daunt (This creature can&apos;t be blocked by creatures with power 2 or less.)
 Enchanted creature gets +3/+1 and has deathtouch and daunt.</text>

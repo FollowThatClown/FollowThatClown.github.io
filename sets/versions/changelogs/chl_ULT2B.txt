@@ -1,4 +1,55 @@
-﻿VERSION 11 CHANGELOG
+﻿VERSION 12 CHANGELOG
+====================
+
+
+
+G.D.A Control Room
+rules_text: {T}: Add {C}.
+{T}, Pay 1 life: Add {W}{U}.
+{W}{U}, {T}: Surveil 2. Activate only if a creature you controlled left this turn. => {T}: Add {C}.
+{T}, Pay 1 life: Add {W} or {U}.
+{W}{U}, {T}: Surveil 2. Activate only if a creature you controlled left this turn.
+
+Cecil, G.D.A Director
+rules_text: Whenever Cecil or another creature you control leaves, you may put a +1/+1 counter on target creature. Do this only once each turn.
+{5}: Exile Cecil. Return him to the battlefield under your control at the beginning of the next end step. => Whenever Cecil or another creature you control leaves, you may put a +1/+1 counter on target creature. Do this only once each turn.
+[i]Teleportation Network[/i] — {4}{WU}: Exile target creature you control. Return it to the battlefield under your control at the beginning of the next end step.
+
+Robot
+rules_text: Vigilance
+Whenever a creature you control leaves, put an analysis counter on Robot. This ability triggers only once each turn.
+{1}, {T}: Draw a card. Discard a card unless you remove a counter from Robot. => Vigilance
+Whenever a creature you control leaves, put an analysis counter on Robot.
+{1}, {T}: Draw a card. Discard a card unless you remove a counter from Robot.
+
+Invincible, Mark Grayson
+rules_text: Flying, indestructible
+At the beginning of your upkeep, choose one.
+• [i]Be the Good Guy[/i] — Tap Invincible. If he becomes tapped this way, draw a card.
+• [i]Save The World[/i] — Sacrifice a creature. => Flying, indestructible
+At the beginning of your upkeep, tap Invincible.
+Whenever a creature you control leaves, untap Invincible.
+flavor_text: [i]“You can't do both, Mark.”
+—Cecil Stedman[/i] => [i]“I don't get to be tired or take a night off, and neither does [b]Invincible.[/b]”[/i]
+
+Tools of the Trade
+rules_text: Flash
+When this artifact enters, target creature gains deathtouch until end of turn. If that creature already had deathtouch, put two +1/+1 counters on it instead.
+{2}, {T}: Surveil 2. If a creature dealt combat damage to an opponent this turn, draw a card. => Flash
+When this artifact enters, put your choice of a deathtouch counter or a +1/+1 counter on target creature.
+{2}, {T}: Surveil 2. If a creature dealt combat damage to an opponent this turn, draw a card.
+
+Wraith Form
+rules_text: Bestow {4}{G} [i](If you cast this card for its bestow cost, it's an Aura spell with enchant creature. It becomes a creature again if it's not attached.)[/i]
+Deathtouch
+Daunt [i](This creature can't be blocked by creatures with power 2 or less.)[/i]
+Enchanted creature gets +3/+1 and has deathtouch and daunt. => Bestow {5}{G} [i](If you cast this card for its bestow cost, it's an Aura spell with enchant creature. It becomes a creature again if it's not attached.)[/i]
+Deathtouch
+Daunt [i](This creature can't be blocked by creatures with power 2 or less.)[/i]
+Enchanted creature gets +3/+1 and has deathtouch and daunt.
+
+
+VERSION 11 CHANGELOG
 ====================
 
 The Field of Pink and Gold added.
